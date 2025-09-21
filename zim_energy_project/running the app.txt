@@ -1,0 +1,3 @@
+conda activate zim_energy
+cd C:\Users\Panashe Bwerudza\Desktop\Panashe\Images\life\Globus\Projects\zim_energy_project
+streamlit run zera.py
